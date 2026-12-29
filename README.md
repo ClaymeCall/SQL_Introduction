@@ -21,3 +21,8 @@ This folder hosts all files for the first project of week 20 of Holberton School
 ### 14-average.sql
 ### 15-groups.sql
 ### 16-no_link.sql
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+
